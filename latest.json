@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "apk": "Rang-1.12.apk",
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apk": "Rang-1.13.apk",
   "size": 39084728,
-  "sha256": "6e6ae63a978bfa89ef0d4d72965dc9806016b8cb94b17aa821a9fdfdb5c889e5",
-  "news": "Every page in one place, and your colouring on the home screen"
+  "sha256": "8ea62385b0327e5a6581c1c4983dd289ca46de095e1d85e1553845b5e9ad443d",
+  "news": "A tidier home screen, with every page one tap away"
 }
